@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "opus-international-group",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-09",
+  "observability": {
+    "enabled": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "opus_db"
+    }
+  ]
+}
